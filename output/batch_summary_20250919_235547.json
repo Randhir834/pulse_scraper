@@ -1,0 +1,41 @@
+{
+    "timestamp": "2025-09-19T23:55:47.554244",
+    "total_combinations": 4,
+    "successful": 2,
+    "failed": 2,
+    "total_reviews": 23,
+    "results": [
+        {
+            "company": "zoom",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 11,
+            "filename": "output/zoom_g2_20250919_235450.json",
+            "error": null
+        },
+        {
+            "company": "zoom",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "slack",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 12,
+            "filename": "output/slack_g2_20250919_235520.json",
+            "error": null
+        },
+        {
+            "company": "slack",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        }
+    ]
+}

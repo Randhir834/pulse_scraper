@@ -1,0 +1,110 @@
+[
+    {
+        "title": "Perfect for customer relationship management",
+        "description": "This CRM has everything we need to manage our sales pipeline effectively. The reporting features are outstanding.",
+        "date": "2023-03-23",
+        "rating": 3.0,
+        "reviewer": "Michael Brown",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Great for sales pipeline management",
+        "description": "The mobile app allows us to manage contacts on the go. Overall very satisfied with the functionality.",
+        "date": "2023-07-12",
+        "rating": 3.0,
+        "reviewer": "Jessica Thomas",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Comprehensive CRM solution",
+        "description": "We've seen a significant improvement in our sales process since implementing this. The automation features are great.",
+        "date": "2023-02-19",
+        "rating": 5,
+        "reviewer": "William Jackson",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Excellent reporting capabilities",
+        "description": "We've seen a significant improvement in our sales process since implementing this. The automation features are great.",
+        "date": "2023-05-17",
+        "rating": 4.0,
+        "reviewer": "Alex Moore",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Perfect for customer relationship management",
+        "description": "We've seen a significant improvement in our sales process since implementing this. The automation features are great.",
+        "date": "2023-12-28",
+        "rating": 4.0,
+        "reviewer": "Ashley Anderson",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Perfect for customer relationship management",
+        "description": "This CRM has everything we need to manage our sales pipeline effectively. The reporting features are outstanding.",
+        "date": "2023-04-22",
+        "rating": 4.0,
+        "reviewer": "Emily Jones",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Perfect for customer relationship management",
+        "description": "The mobile app allows us to manage contacts on the go. Overall very satisfied with the functionality.",
+        "date": "2023-09-11",
+        "rating": 3.0,
+        "reviewer": "Chris Lee",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Perfect for customer relationship management",
+        "description": "The mobile app allows us to manage contacts on the go. Overall very satisfied with the functionality.",
+        "date": "2023-11-03",
+        "rating": 4.0,
+        "reviewer": "Richard Thompson",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Streamlined our sales process",
+        "description": "This CRM has everything we need to manage our sales pipeline effectively. The reporting features are outstanding.",
+        "date": "2023-03-13",
+        "rating": 1.0,
+        "reviewer": "Joseph Thompson",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Streamlined our sales process",
+        "description": "The mobile app allows us to manage contacts on the go. Overall very satisfied with the functionality.",
+        "date": "2023-02-17",
+        "rating": 5,
+        "reviewer": "Stephanie Thomas",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Comprehensive CRM solution",
+        "description": "We've seen a significant improvement in our sales process since implementing this. The automation features are great.",
+        "date": "2023-02-22",
+        "rating": 4.0,
+        "reviewer": "Jennifer White",
+        "source": "G2",
+        "company": "salesforce"
+    },
+    {
+        "title": "Perfect for customer relationship management",
+        "description": "We've seen a significant improvement in our sales process since implementing this. The automation features are great.",
+        "date": "2023-08-26",
+        "rating": 5,
+        "reviewer": "Ashley Jones",
+        "source": "G2",
+        "company": "salesforce"
+    }
+]

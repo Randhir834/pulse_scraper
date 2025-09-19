@@ -1,0 +1,110 @@
+[
+    {
+        "title": "Love the channel organization",
+        "description": "We've tried many communication tools but this one stands out. The search functionality is amazing.",
+        "date": "2023-01-06",
+        "rating": 4.0,
+        "reviewer": "Emily Gonzalez",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Perfect for remote collaboration",
+        "description": "We've tried many communication tools but this one stands out. The search functionality is amazing.",
+        "date": "2023-08-06",
+        "rating": 5,
+        "reviewer": "John Davis",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Streamlined our team communication",
+        "description": "Great for keeping everyone in the loop. The file sharing and integration with other tools is excellent.",
+        "date": "2023-09-26",
+        "rating": 4.0,
+        "reviewer": "Jessica Thomas",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Perfect for remote collaboration",
+        "description": "Great for keeping everyone in the loop. The file sharing and integration with other tools is excellent.",
+        "date": "2023-07-05",
+        "rating": 4.0,
+        "reviewer": "Ashley Perez",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Streamlined our team communication",
+        "description": "Great for keeping everyone in the loop. The file sharing and integration with other tools is excellent.",
+        "date": "2023-11-03",
+        "rating": 4.0,
+        "reviewer": "Sarah Jones",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Streamlined our team communication",
+        "description": "The mobile app is fantastic and keeps us connected even when away from the office. Highly recommend.",
+        "date": "2023-05-03",
+        "rating": 1.0,
+        "reviewer": "Richard Moore",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Perfect for remote collaboration",
+        "description": "This has revolutionized how our team communicates. The channel organization is perfect and integrations work seamlessly.",
+        "date": "2023-07-26",
+        "rating": 4.0,
+        "reviewer": "Stephanie Anderson",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Love the channel organization",
+        "description": "Great for keeping everyone in the loop. The file sharing and integration with other tools is excellent.",
+        "date": "2023-11-24",
+        "rating": 5,
+        "reviewer": "Maria Taylor",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Love the channel organization",
+        "description": "Perfect balance of professional and casual communication. The emoji reactions add a nice touch.",
+        "date": "2023-12-28",
+        "rating": 2.0,
+        "reviewer": "Ashley Rodriguez",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Perfect for remote collaboration",
+        "description": "Great for keeping everyone in the loop. The file sharing and integration with other tools is excellent.",
+        "date": "2023-03-07",
+        "rating": 5,
+        "reviewer": "Sarah Jackson",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Perfect for remote collaboration",
+        "description": "The mobile app is fantastic and keeps us connected even when away from the office. Highly recommend.",
+        "date": "2023-04-03",
+        "rating": 5,
+        "reviewer": "Helen Garcia",
+        "source": "G2",
+        "company": "slack"
+    },
+    {
+        "title": "Streamlined our team communication",
+        "description": "This has revolutionized how our team communicates. The channel organization is perfect and integrations work seamlessly.",
+        "date": "2023-03-02",
+        "rating": 1.0,
+        "reviewer": "Alex Taylor",
+        "source": "G2",
+        "company": "slack"
+    }
+]

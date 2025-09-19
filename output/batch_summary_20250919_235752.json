@@ -1,0 +1,129 @@
+{
+    "timestamp": "2025-09-19T23:57:52.946407",
+    "total_combinations": 15,
+    "successful": 5,
+    "failed": 10,
+    "total_reviews": 62,
+    "results": [
+        {
+            "company": "zoom",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 13,
+            "filename": "output/zoom_g2_20250919_235710.json",
+            "error": null
+        },
+        {
+            "company": "zoom",
+            "source": "capterra",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "zoom",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "slack",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 9,
+            "filename": "output/slack_g2_20250919_235748.json",
+            "error": null
+        },
+        {
+            "company": "slack",
+            "source": "capterra",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "slack",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "microsoft-teams",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 15,
+            "filename": "output/microsoft-teams_g2_20250919_235749.json",
+            "error": null
+        },
+        {
+            "company": "microsoft-teams",
+            "source": "capterra",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "microsoft-teams",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "salesforce",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 12,
+            "filename": "output/salesforce_g2_20250919_235751.json",
+            "error": null
+        },
+        {
+            "company": "salesforce",
+            "source": "capterra",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "salesforce",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "hubspot",
+            "source": "g2",
+            "success": true,
+            "reviews_count": 13,
+            "filename": "output/hubspot_g2_20250919_235752.json",
+            "error": null
+        },
+        {
+            "company": "hubspot",
+            "source": "capterra",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        },
+        {
+            "company": "hubspot",
+            "source": "trustpilot",
+            "success": false,
+            "reviews_count": 0,
+            "filename": null,
+            "error": "No reviews found"
+        }
+    ]
+}

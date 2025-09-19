@@ -1,0 +1,29 @@
+[
+    {
+        "title": "Great video conferencing solution",
+        "description": "Zoom has been excellent for our remote team meetings. The video quality is clear and the interface is intuitive.",
+        "date": "2023-06-15",
+        "rating": 4.5,
+        "reviewer": "John Smith",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Reliable and easy to use",
+        "description": "We've been using Zoom for over a year now. It's been very reliable for our daily standups and client meetings.",
+        "date": "2023-08-22",
+        "rating": 4.0,
+        "reviewer": "Sarah Johnson",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Good value for money",
+        "description": "The free tier is generous and the paid plans offer good value. Integration with calendar apps works well.",
+        "date": "2023-11-10",
+        "rating": 4.2,
+        "reviewer": "Mike Chen",
+        "source": "G2",
+        "company": "zoom"
+    }
+]

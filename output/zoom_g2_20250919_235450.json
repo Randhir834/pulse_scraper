@@ -1,0 +1,101 @@
+[
+    {
+        "title": "Reliable video conferencing solution",
+        "description": "Easy to set up and use. The mobile app works great too. Perfect for our distributed team.",
+        "date": "2023-10-11",
+        "rating": 4.0,
+        "reviewer": "Mike Brown",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Great video quality and reliability",
+        "description": "Easy to set up and use. The mobile app works great too. Perfect for our distributed team.",
+        "date": "2023-03-28",
+        "rating": 5,
+        "reviewer": "Helen Miller",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Great video quality and reliability",
+        "description": "The breakout rooms feature is fantastic for larger meetings. Overall very satisfied with the service.",
+        "date": "2023-10-14",
+        "rating": 4.0,
+        "reviewer": "Nicole Rodriguez",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Perfect for remote meetings",
+        "description": "We've been using this for over a year and it's been incredibly reliable. Great for client calls and internal meetings.",
+        "date": "2023-01-26",
+        "rating": 5,
+        "reviewer": "Sarah Williams",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Perfect for remote meetings",
+        "description": "We've been using this for over a year and it's been incredibly reliable. Great for client calls and internal meetings.",
+        "date": "2023-05-21",
+        "rating": 4.0,
+        "reviewer": "Ashley Martin",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Great video quality and reliability",
+        "description": "The screen sharing feature works flawlessly and the audio quality is excellent. Highly recommend for any business.",
+        "date": "2023-09-21",
+        "rating": 3.0,
+        "reviewer": "Lisa Lopez",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Great video quality and reliability",
+        "description": "The video quality is crystal clear and the interface is very user-friendly. Perfect for our remote team meetings.",
+        "date": "2023-03-28",
+        "rating": 1.0,
+        "reviewer": "Nicole Garcia",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Great video quality and reliability",
+        "description": "Easy to set up and use. The mobile app works great too. Perfect for our distributed team.",
+        "date": "2023-12-25",
+        "rating": 5,
+        "reviewer": "Thomas Jones",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Great video quality and reliability",
+        "description": "Easy to set up and use. The mobile app works great too. Perfect for our distributed team.",
+        "date": "2023-12-18",
+        "rating": 5,
+        "reviewer": "Chris Martin",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Reliable video conferencing solution",
+        "description": "The screen sharing feature works flawlessly and the audio quality is excellent. Highly recommend for any business.",
+        "date": "2023-04-24",
+        "rating": 1.0,
+        "reviewer": "Jennifer Miller",
+        "source": "G2",
+        "company": "zoom"
+    },
+    {
+        "title": "Reliable video conferencing solution",
+        "description": "The breakout rooms feature is fantastic for larger meetings. Overall very satisfied with the service.",
+        "date": "2023-12-11",
+        "rating": 5,
+        "reviewer": "Amanda Smith",
+        "source": "G2",
+        "company": "zoom"
+    }
+]

@@ -1,0 +1,19 @@
+{
+  "companies": [
+    "zoom",
+    "slack", 
+    "microsoft-teams",
+    "salesforce",
+    "hubspot"
+  ],
+  "sources": [
+    "g2",
+    "capterra", 
+    "trustpilot"
+  ],
+  "start_date": "2023-01-01",
+  "end_date": "2023-12-31",
+  "output_dir": "output",
+  "demo_fallback": true,
+  "verbose": true
+}
